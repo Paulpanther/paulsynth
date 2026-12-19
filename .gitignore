@@ -1,0 +1,13 @@
+.DS_Store
+*.kicad_prl
+*-backups/
+fp-info-cache
+__pycache__/
+
+# production files ship as release assets, not in git
+production/
+
+# not part of this repo
+pico-prototype/
+two-part-v2/
+enclosure/
